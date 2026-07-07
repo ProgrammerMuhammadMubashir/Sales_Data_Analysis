@@ -1,0 +1,49 @@
+NORTHWIND RETAIL CO. — Q1 SALES DATA CLEANUP & ANALYSIS
+File: northwind_q1_sales_raw.csv
+
+=========================================
+KNOWN / SUSPECTED ISSUES IN THE DATA
+=========================================
+1. Missing values present in: Quantity, UnitPrice, Category, Customer
+2. Duplicate rows exist (some orders repeated exactly)
+3. OrderDate is inconsistently formatted (mix of YYYY-MM-DD, DD/MM/YYYY,
+   and MM/DD/YYYY style strings — same column, different formats per row)
+4. Product names have inconsistent casing and stray whitespace
+   (e.g. "Wireless Mouse" vs "WIRELESS MOUSE" vs "  Phone Case  ")
+5. Category values are inconsistently formatted (casing, trailing spaces)
+6. Some Quantity values are negative
+7. A few UnitPrice values look like extreme outliers compared to the rest
+
+=========================================
+TASKS TO COMPLETE
+=========================================
+[ ] 1. Load the CSV and inspect it (shape, dtypes, missing values, duplicates)
+
+[ ] 2. Clean the data:
+       - Standardize Product name formatting (casing + whitespace)
+       - Standardize Category formatting (casing + whitespace)
+       - Handle missing values (decide + document approach per column)
+       - Remove duplicate rows
+       - Standardize OrderDate into a single consistent date format
+       - Decide how to handle negative Quantity values (document reasoning)
+       - Decide how to handle outlier UnitPrice values (document reasoning)
+
+[ ] 3. Analysis — produce these 4 outputs:
+       a) Total revenue by product category
+       b) Top 5 best-selling products by total quantity sold
+       c) Monthly sales trend (total revenue per month, Jan/Feb/Mar)
+       d) List of data quality issues found, written as if reporting to a client
+
+[ ] 4. Deliverable format:
+       - One notebook or script
+       - Cleaned dataset saved as a new CSV
+       - Short written summary of cleaning decisions (a few bullet points is fine)
+
+=========================================
+NOTES
+=========================================
+- No visualizations required for this round
+- Document your reasoning for any judgment calls (e.g. how you treated
+  negative quantities or outlier prices) — client wants to understand
+  the "why," not just the final numbers
+- Due: tomorrow
